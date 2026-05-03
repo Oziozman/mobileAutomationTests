@@ -1,0 +1,11 @@
+appId: com.pozitron.hepsiburada
+---
+- assertVisible:
+    text: ".*"
+
+- tapOn:
+    index: 0
+    id: ".*product.*"
+
+- assertVisible:
+    text: "Sepete Ekle"

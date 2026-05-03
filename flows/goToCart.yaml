@@ -1,0 +1,9 @@
+appId: com.pozitron.hepsiburada
+---
+- runFlow:
+    when:
+      visible:
+        text: "Sepete git"
+    commands:
+      - tapOn:
+          text: "Sepete git"

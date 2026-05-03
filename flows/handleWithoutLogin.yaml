@@ -1,0 +1,38 @@
+appId: com.pozitron.hepsiburada
+---
+# Ödemeye geç
+- runFlow:
+    when:
+      visible:
+        text: "Ödemeye geç"
+    commands:
+      - tapOn:
+          text: "Ödemeye geç"
+
+# Guest devam
+- runFlow:
+    when:
+      visible:
+        text: "Üye olmadan devam et"
+    commands:
+      - tapOn:
+          text: "Üye olmadan devam et"
+
+# 🔽 BURAYA EKLENECEK
+- scrollUntilVisible:
+    element:
+      text: ".*posta.*"
+    direction: DOWN
+
+- assertVisible:
+    text: ".*posta.*"
+
+# Email gir
+- tapOn:
+    text: ".*posta.*"
+
+- inputText: "${RANDOM_EMAIL}"
+
+# Devam et
+- tapOn:
+    text: "Devam et"

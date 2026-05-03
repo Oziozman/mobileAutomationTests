@@ -1,0 +1,23 @@
+appId: com.pozitron.hepsiburada
+
+env:
+  RANDOM_EMAIL: "oguzhan.${Math.floor(Math.random()*100000)}@gmail.com"
+
+---
+- runFlow:
+    file: flows/launch.yaml
+
+- runFlow:
+    file: flows/openFirstProduct.yaml
+
+- runFlow:
+    file: flows/addToCart.yaml
+
+- runFlow:
+    file: flows/goToCart.yaml
+
+- runFlow:
+    file: flows/handleWithoutLogin.yaml
+
+- runFlow:
+    file: flows/verifyCart.yaml

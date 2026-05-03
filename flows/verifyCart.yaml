@@ -1,0 +1,11 @@
+appId: com.pozitron.hepsiburada
+---
+# Sepet sayfası açıldı mı
+- assertVisible:
+    text: "Sepetim"
+
+
+# Ürün satırı var mı (fiyat üzerinden doğrulama)
+- assertVisible:
+    text: ".*TL.*"
+
